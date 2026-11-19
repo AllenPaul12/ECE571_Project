@@ -1,2 +1,8 @@
-# ECE571_Project
-Repository for the ECE 571 Final Project (Parameterized Synch. FIFO)
+# Branch for Verification/Testbench
+
+
+
+This branch houses the files and documentation for the verification/testbench side of the
+
+project. 
+
