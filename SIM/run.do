@@ -12,8 +12,8 @@
 
 # ---------------- User settings ----------------
 set TOP        fifo_tb
-set DUT_FILE   sync_fifo.sv
-set TB_FILE    fifo_tb.sv
+set DUT_FILE   ../RTL/sync_fifo.sv
+set TB_FILE    ../TB/tb_synch_fifo.sv
 set DEPTH      4          ;# try 8 or 16 to test parameterization
 set DATA_WIDTH 8          ;# try 16 or 32 as well
 
