@@ -1,21 +1,35 @@
 # =============================================================================
 # run.do - compile, simulate, and report coverage for the sync_fifo testbench
-# Tool : QuestaSim
+# ECE 571 Final Project - Group 1 (Parameterized Synchronous FIFO)
+# Tool : Questa / ModelSim
 #
-# GUI   :  vsim -do run.do          (or:  do run.do   from the transcript)
-# Batch :  vsim -c -do run.do       (quits automatically when finished)
-#
-# Files (same folder): sync_fifo.sv  fifo_tb.sv
+# Usage (works from any of these locations):
+#   * repo SIM/ folder   :  cd SIM ; vsim -c -do run.do
+#   * repo root folder   :  vsim -c -do SIM/run.do
+#   * flat folder        :  sync_fifo.sv + tb_synch_fifo.sv + run.do together
+# GUI :  vsim -do run.do        Batch :  vsim -c -do run.do
 #
 # @author: Allen Paul
 # =============================================================================
 
 # ---------------- User settings ----------------
 set TOP        fifo_tb
-set DUT_FILE   ../RTL/sync_fifo.sv
-set TB_FILE    ../TB/tb_synch_fifo.sv
 set DEPTH      4          ;# try 8 or 16 to test parameterization
 set DATA_WIDTH 8          ;# try 16 or 32 as well
+set TOGGLE     0          ;# 1 = also collect toggle coverage on the DUT
+
+# ---------------- Locate source files ----------------
+if       {[file exists ../RTL/sync_fifo.sv]} {
+    set DUT_FILE ../RTL/sync_fifo.sv ; set TB_FILE ../TB/tb_synch_fifo.sv   ;# run from SIM/
+} elseif {[file exists RTL/sync_fifo.sv]} {
+    set DUT_FILE RTL/sync_fifo.sv    ; set TB_FILE TB/tb_synch_fifo.sv      ;# run from repo root
+} else {
+    set DUT_FILE sync_fifo.sv        ; set TB_FILE tb_synch_fifo.sv         ;# flat folder
+}
+if {![file exists $DUT_FILE] || ![file exists $TB_FILE]} {
+    error "Cannot find $DUT_FILE and/or $TB_FILE. Run from SIM/, the repo root, or a folder containing both files."
+}
+echo "Using DUT: $DUT_FILE   TB: $TB_FILE   (DEPTH=$DEPTH, DATA_WIDTH=$DATA_WIDTH)"
 
 # ---------------- Clean start ----------------
 catch {quit -sim}
@@ -25,7 +39,9 @@ vmap work work
 
 # ---------------- Compile (DUT first, then testbench) ----------------
 # +cover=bcesf : branch, condition, expression, statement, FSM code coverage (DUT)
-vlog -sv -work work +cover=bcesf -lint $DUT_FILE
+set COVER bcesf
+if {$TOGGLE} { append COVER t }
+vlog -sv -work work +cover=$COVER $DUT_FILE
 vlog -sv -work work $TB_FILE
 
 # ---------------- Elaborate / start simulation ----------------
@@ -34,7 +50,7 @@ vsim -voptargs=+acc -coverage -assertdebug -onfinish stop \
      -GDEPTH=$DEPTH -GDATA_WIDTH=$DATA_WIDTH \
      work.$TOP
 
-# ---------------- Waveforms ----------------
+# ---------------- Waveforms (GUI only) ----------------
 if {![batch_mode]} {
     add wave -noupdate -divider {Clock / Reset}
     add wave -noupdate /$TOP/clk
@@ -70,10 +86,10 @@ if {![batch_mode]} {
 run -all
 
 # ---------------- Coverage reports ----------------
-coverage save -onexit fifo_tb.ucdb
+coverage save fifo_tb.ucdb
 coverage report -summary
-coverage report -detail -cvg -file cov_functional.txt
-coverage report -detail -code bcesf -file cov_code.txt
+coverage report -detail -cvg -output cov_functional.txt
+coverage report -detail -code $COVER -output cov_code.txt
 echo "Reports written: cov_functional.txt, cov_code.txt, fifo_tb.ucdb"
 
 # ---------------- Wrap up ----------------
