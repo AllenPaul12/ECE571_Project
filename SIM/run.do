@@ -14,7 +14,7 @@
 
 # ---------------- User settings ----------------
 set TOP        fifo_tb
-set DEPTH      4          ;# try 8 or 16 to test parameterization
+set DEPTH      4          ;# try 8 or 16 to check parameterization
 set DATA_WIDTH 8          ;# try 16 or 32 as well
 set TOGGLE     0          ;# 1 = also collect toggle coverage on the DUT
 
