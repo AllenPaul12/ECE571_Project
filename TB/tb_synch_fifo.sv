@@ -2,6 +2,8 @@
 // ECE 571 - Parameterized Synchronous FIFO : Testbench
 // Group 1 (Allen Paul, Gayathiri Subramani)
 //
+// @author: Allen Paul
+//
 // Implements the group's low-level pseudocode (tb_lowlevel.txt):
 //   parameters/signals -> clock & reset -> driver tasks -> monitor/scoreboard
 //   -> assertions -> functional coverage -> main test sequence (steps 1-7)
@@ -15,8 +17,8 @@
 //                       empty         -> write accepted, read rejected
 //   (full/empty are the values BEFORE the clock edge)
 //
-// Timing convention (same as the pseudocode): drivers change inputs at negedge
-// and release them 1 time-unit after the posedge, so every driver task returns
+// Timing convention: drivers change inputs at negedge and release them 
+// 1 time-unit after the posedge, so every driver task returns
 // just AFTER the clock edge it used. DUT outputs are therefore settled when a
 // driver returns and can be checked immediately.
 //==============================================================================
