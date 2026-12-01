@@ -24,5 +24,4 @@ vsim -c -do run.do     # batch mode
 A passing run prints `RESULT: PASS` and the functional coverage percentage.
 Coverage reports are written to `SIM/`. To test other configurations, change
 `DEPTH` / `DATA_WIDTH` at the top of `run.do`.
-'@ | Set-Content README.md -Encoding ascii
 
