@@ -1,0 +1,362 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /fifo_tb
+=== Design Unit: work.fifo_tb
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         15        na        na        na
+            Covergroup Bins         36        36         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /fifo_tb/fifo_cg                                100.00%        100          -    Covered              
+    covered/total bins:                                    36         36          -                      
+    missing/total bins:                                     0         36          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_WR_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RD_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_FULL                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_EMPTY                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_OCC                                 100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_SIMUL                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_OVF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_UNF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_WR_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RD_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RST                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_OPS                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_FULL                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_EMPTY                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_SIMUL_OCC                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/fifo_tb/cg                     100.00%        100          -    Covered              
+    covered/total bins:                                    36         36          -                      
+    missing/total bins:                                     0         36          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_WR_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      1150          1          -    Covered              
+        bin auto[1]                                      1458          1          -    Covered              
+    Coverpoint CP_RD_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      1152          1          -    Covered              
+        bin auto[1]                                      1456          1          -    Covered              
+    Coverpoint CP_FULL                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2110          1          -    Covered              
+        bin auto[1]                                       497          1          -    Covered              
+    Coverpoint CP_EMPTY                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2077          1          -    Covered              
+        bin auto[1]                                       530          1          -    Covered              
+    Coverpoint CP_OCC                                 100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin empty_b                                       531          1          -    Covered              
+        bin almost_empty                                  596          1          -    Covered              
+        bin partial                                      1580          1          -    Covered              
+        bin almost_full                                   535          1          -    Covered              
+        bin full_b                                        497          1          -    Covered              
+    Coverpoint CP_SIMUL                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin both                                          515          1          -    Covered              
+    Coverpoint CP_OVF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin attempted                                     239          1          -    Covered              
+    Coverpoint CP_UNF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin attempted                                     247          1          -    Covered              
+    Coverpoint CP_WR_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wrapped                                       278          1          -    Covered              
+    Coverpoint CP_RD_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wrapped                                       274          1          -    Covered              
+    Coverpoint CP_RST                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin asserted                                       17          1          -    Covered              
+    Cross CROSS_OPS                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         515          1          -    Covered              
+            bin <auto[0],auto[1]>                         941          1          -    Covered              
+            bin <auto[1],auto[0]>                         943          1          -    Covered              
+            bin <auto[0],auto[0]>                         209          1          -    Covered              
+    Cross CROSS_FULL                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         336          1          -    Covered              
+            bin <auto[0],auto[1]>                         161          1          -    Covered              
+            bin <auto[1],auto[0]>                        1122          1          -    Covered              
+            bin <auto[0],auto[0]>                         988          1          -    Covered              
+    Cross CROSS_EMPTY                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         352          1          -    Covered              
+            bin <auto[0],auto[1]>                         178          1          -    Covered              
+            bin <auto[1],auto[0]>                        1104          1          -    Covered              
+            bin <auto[0],auto[0]>                         973          1          -    Covered              
+    Cross CROSS_SIMUL_OCC                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both,full_b>                              97          1          -    Covered              
+            bin <both,almost_full>                        107          1          -    Covered              
+            bin <both,partial>                            313          1          -    Covered              
+            bin <both,almost_empty>                       134          1          -    Covered              
+            bin <both,empty_b>                            105          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /fifo_tb/fifo_cg                                100.00%        100          -    Covered              
+    covered/total bins:                                    36         36          -                      
+    missing/total bins:                                     0         36          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_WR_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RD_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_FULL                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_EMPTY                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_OCC                                 100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_SIMUL                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_OVF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_UNF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_WR_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RD_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint CP_RST                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_OPS                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_FULL                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_EMPTY                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross CROSS_SIMUL_OCC                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/fifo_tb/cg                     100.00%        100          -    Covered              
+    covered/total bins:                                    36         36          -                      
+    missing/total bins:                                     0         36          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_WR_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      1150          1          -    Covered              
+        bin auto[1]                                      1458          1          -    Covered              
+    Coverpoint CP_RD_EN                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      1152          1          -    Covered              
+        bin auto[1]                                      1456          1          -    Covered              
+    Coverpoint CP_FULL                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2110          1          -    Covered              
+        bin auto[1]                                       497          1          -    Covered              
+    Coverpoint CP_EMPTY                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2077          1          -    Covered              
+        bin auto[1]                                       530          1          -    Covered              
+    Coverpoint CP_OCC                                 100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin empty_b                                       531          1          -    Covered              
+        bin almost_empty                                  596          1          -    Covered              
+        bin partial                                      1580          1          -    Covered              
+        bin almost_full                                   535          1          -    Covered              
+        bin full_b                                        497          1          -    Covered              
+    Coverpoint CP_SIMUL                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin both                                          515          1          -    Covered              
+    Coverpoint CP_OVF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin attempted                                     239          1          -    Covered              
+    Coverpoint CP_UNF                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin attempted                                     247          1          -    Covered              
+    Coverpoint CP_WR_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wrapped                                       278          1          -    Covered              
+    Coverpoint CP_RD_WRAP                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wrapped                                       274          1          -    Covered              
+    Coverpoint CP_RST                                 100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin asserted                                       17          1          -    Covered              
+    Cross CROSS_OPS                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         515          1          -    Covered              
+            bin <auto[0],auto[1]>                         941          1          -    Covered              
+            bin <auto[1],auto[0]>                         943          1          -    Covered              
+            bin <auto[0],auto[0]>                         209          1          -    Covered              
+    Cross CROSS_FULL                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         336          1          -    Covered              
+            bin <auto[0],auto[1]>                         161          1          -    Covered              
+            bin <auto[1],auto[0]>                        1122          1          -    Covered              
+            bin <auto[0],auto[0]>                         988          1          -    Covered              
+    Cross CROSS_EMPTY                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1]>                         352          1          -    Covered              
+            bin <auto[0],auto[1]>                         178          1          -    Covered              
+            bin <auto[1],auto[0]>                        1104          1          -    Covered              
+            bin <auto[0],auto[0]>                         973          1          -    Covered              
+    Cross CROSS_SIMUL_OCC                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both,full_b>                              97          1          -    Covered              
+            bin <both,almost_full>                        107          1          -    Covered              
+            bin <both,partial>                            313          1          -    Covered              
+            bin <both,almost_empty>                       134          1          -    Covered              
+            bin <both,empty_b>                            105          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

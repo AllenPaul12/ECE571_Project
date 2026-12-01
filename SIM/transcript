@@ -1,0 +1,96 @@
+# do run.do
+# fifo_tb
+# sync_fifo.sv
+# tb_synch_fifo.sv
+# 4
+# 8
+# 0
+# QuestaSim-64 vmap 2024.2 Lib Mapping Utility 2024.05 May 20 2024
+# vmap work work 
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:17:24 on Nov 30,2026
+# vlog -sv -work work "+cover=bcesf" -lint sync_fifo.sv 
+# -- Compiling module sync_fifo
+# 
+# Top level modules:
+# 	sync_fifo
+# End time: 14:17:24 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:17:24 on Nov 30,2026
+# vlog -sv -work work tb_synch_fifo.sv 
+# -- Compiling package tb_synch_fifo_sv_unit
+# -- Compiling module fifo_tb
+# 
+# Top level modules:
+# 	fifo_tb
+# End time: 14:17:24 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -coverage -assertdebug -onfinish stop work.fifo_tb -GDATA_WIDTH=8 -GDEPTH=4 
+# Start time: 14:17:24 on Nov 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_synch_fifo_sv_unit(fast)
+# Loading work.fifo_tb(fast)
+# Loading work.sync_fifo(fast)
+# [0] TEST 1: initial reset
+# [46000] TEST 2: fill to capacity + write while full
+# [106000] TEST 3: drain to empty + read while empty
+# [166000] TEST 4: pointer wrap-around + simultaneous rd/wr
+# [276000] TEST 4b: simultaneous rd/wr on empty / partly filled / full
+# [736000] TEST 5: mid-operation reset
+# [926000] TEST: random 'default mix' (1000 ops               )
+# [10926000] TEST: random 'write-heavy' (500 ops               )
+# [15926000] TEST: random 'read-heavy' (500 ops               )
+# [20926000] TEST: random 'with resets' (500 ops, random resets)
+# 
+# ================ SUMMARY ================
+#  Simulation Complete. Transactions: 1104, Errors: 0
+#  Accepted writes   : 1122
+#  Checks performed  : 15673
+#  Functional Coverage: 100.00 %
+#  RESULT: PASS
+# =========================================
+# 
+# ** Note: $finish    : tb_synch_fifo.sv(479)
+#    Time: 26076 ns  Iteration: 0  Instance: /fifo_tb
+# Break in NamedBeginStat main_test at tb_synch_fifo.sv line 479
+# Stopped at tb_synch_fifo.sv line 479
+# Coverage Report Totals BY INSTANCES: Number of Instances 3
+# 
+#     Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+#     ----------------              ----      ----    ------    ------  --------
+#     Assertions                      11        11         0         1   100.00%
+#     Branches                        13        13         0         1   100.00%
+#     Conditions                       6         6         0         1   100.00%
+#     Covergroups                      1        na        na         1   100.00%
+#         Coverpoints/Crosses         15        na        na         1        na
+#             Covergroup Bins         36        36         0         1   100.00%
+#     Expressions                      6         4         2         1    66.66%
+#     Statements                      17        15         2         1    88.23%
+# Total coverage (filtered view): 92.48%
+# 
+# 
+# ** Warning: (vsim-19053) Option '-file' has been deprecated. Please use option '-output' instead.
+# ** Warning: (vsim-19053) Option '-file' has been deprecated. Please use option '-output' instead.
+# Reports written: cov_functional.txt, cov_code.txt, fifo_tb.ucdb
+# Saving coverage database on exit...
+# End time: 14:17:26 on Nov 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 3
